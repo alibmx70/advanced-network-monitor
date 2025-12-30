@@ -1,6 +1,6 @@
 from django.contrib import admin
+from .models import Device, InterfaceData
 
 # Register your models here.
-# بعداً می‌توانید مدل Device را اینجا ثبت کنید تا در پنل ادمین نمایش داده شود
-# from .models import Device
-# admin.site.register(Device)
+admin.site.register(Device)
+admin.site.register(InterfaceData)
